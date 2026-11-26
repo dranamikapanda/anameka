@@ -3,7 +3,7 @@
 @tailwind utilities;
 
 :root {
-  --ivory: #FEFBEA; --cream: #F8F0CB; --gold: #C8912F; --gold-light: #F2C766; --plum: #4E0D1B; --charcoal: #2E2E2E; --maroon: #4E0D1B; --navy-header: #0B1A30;
+  --ivory: #FEFBEA; --cream: #F8F0CB; --gold: #C8912F; --gold-light: #F2C766; --plum: #0B1A30; --charcoal: #2E2E2E; --maroon: #0B1A30; --navy-header: #0B1A30;
 }
 
 @layer base {
