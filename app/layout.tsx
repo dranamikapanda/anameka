@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   formatDetection: { telephone: false },
   ...(env.gscVerification ? { verification: { google: env.gscVerification } } : {}),
 };
-export const viewport: Viewport = { themeColor: "#441F51", width: "device-width", initialScale: 1 };
+export const viewport: Viewport = { themeColor: "#0B1A30", width: "device-width", initialScale: 1 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

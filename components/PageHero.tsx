@@ -25,7 +25,7 @@ export function PageHero({
   return (
     <section className="relative isolate overflow-hidden bg-gradient-to-b from-plum-deep via-plum to-plum-darkest text-ivory pb-16 pt-32 sm:pb-20 sm:pt-40 md:pb-24 md:pt-44 border-b border-gold/25 shadow-luxury">
       {/* Ambient celestial gold radial glows */}
-      <div className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_80%_35%,rgba(212,175,55,0.15)_0%,rgba(68,31,81,0.5)_45%,transparent_75%)]" />
+      <div className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_80%_35%,rgba(212,175,55,0.15)_0%,rgba(78,13,27,0.5)_45%,transparent_75%)]" />
       <div className="pointer-events-none absolute -top-24 -left-24 h-96 w-96 rounded-full bg-gold/10 blur-[120px]" />
 
       {/* Sacred Yantra geometry lines off the right edge */}

@@ -25,10 +25,10 @@ export default {
           dark: "#071120",
         },
         plum: {
-          DEFAULT: "#441F51",
-          deep: "#2B1234",
-          soft: "#6B3F7A",
-          darkest: "#1A0B20",
+          DEFAULT: "#4E0D1B",
+          deep: "#380712",
+          soft: "#6B1A2A",
+          darkest: "#200408",
         },
         whatsapp: {
           DEFAULT: "#25D366",
@@ -44,11 +44,11 @@ export default {
       },
       maxWidth: { prose: "68ch" },
       boxShadow: {
-        soft: "0 18px 50px -24px rgba(68,31,81,0.28)",
+        soft: "0 18px 50px -24px rgba(78,13,27,0.28)",
         gold: "0 10px 30px -12px rgba(200,145,47,0.45)",
         "gold-glow": "0 0 35px -5px rgba(242,199,102,0.35)",
         "whatsapp-glow": "0 8px 25px -4px rgba(37,211,102,0.45)",
-        luxury: "0 20px 60px -15px rgba(43,18,52,0.5)",
+        luxury: "0 20px 60px -15px rgba(56,7,18,0.5)",
       },
       animation: {
         "spin-slow": "spin 35s linear infinite",

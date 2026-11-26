@@ -140,7 +140,7 @@ export default async function Home() {
       {/* Hero Section */}
       <section className="relative isolate overflow-hidden bg-plum-deep">
         {/* Ambient celestial luxury backdrop */}
-        <div className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_70%_45%,#6B3F7A_0%,#441F51_38%,#2B1234_75%)]" />
+        <div className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_70%_45%,#6B1A2A_0%,#4E0D1B_38%,#380712_75%)]" />
         <div className="absolute top-1/4 left-10 h-72 w-72 rounded-full bg-gold/10 blur-[100px] pointer-events-none" />
 
         <div className="container-x grid items-center gap-8 sm:gap-10 lg:gap-12 pt-28 pb-10 sm:pt-32 sm:pb-12 lg:pt-36 lg:pb-14 lg:grid-cols-12">
