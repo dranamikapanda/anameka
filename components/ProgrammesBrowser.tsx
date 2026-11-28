@@ -51,11 +51,10 @@ export function ProgrammesBrowser({ programmes }: { programmes: Programme[] }) {
                 setActiveAudience(f.id);
                 track("service_view", { audience: f.id });
               }}
-              className={`rounded-full px-4 sm:px-5 py-2 text-xs sm:text-sm font-medium transition-all duration-300 ${
-                activeAudience === f.id
+              className={`rounded-full px-4 sm:px-5 py-2 text-xs sm:text-sm font-medium transition-all duration-300 ${activeAudience === f.id
                   ? "border border-gold bg-gradient-to-r from-plum to-plum-deep text-ivory shadow-soft"
                   : "border border-gold/30 bg-white/80 text-plum hover:border-gold hover:bg-cream"
-              }`}
+                }`}
             >
               {f.label}
             </button>

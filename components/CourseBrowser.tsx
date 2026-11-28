@@ -58,11 +58,10 @@ export function CourseBrowser({
           <button
             key={cat.id}
             onClick={() => setActiveCategory(cat.id)}
-            className={`rounded-full px-5 py-2 text-xs sm:text-sm font-medium transition-all duration-300 ${
-              activeCategory === cat.id
+            className={`rounded-full px-5 py-2 text-xs sm:text-sm font-medium transition-all duration-300 ${activeCategory === cat.id
                 ? "border border-gold bg-gradient-to-r from-plum to-plum-deep text-ivory shadow-soft"
                 : "border border-gold/30 bg-white/80 text-plum hover:border-gold hover:bg-cream"
-            }`}
+              }`}
           >
             {cat.label}
           </button>
