@@ -17,6 +17,7 @@ import { MasterOverviewPillars } from "@/components/MasterOverviewPillars";
 import { AssociatedBrands } from "@/components/AssociatedBrands";
 import { InstitutionalClients } from "@/components/InstitutionalClients";
 import { VedantaGurukulVision } from "@/components/VedantaGurukulVision";
+import { HandwritingMasterySpotlight } from "@/components/HandwritingMasterySpotlight";
 import {
   GraduationCap,
   Briefcase,
@@ -359,6 +360,9 @@ export default async function Home() {
 
       {/* Institutional Clients & Work Done */}
       <InstitutionalClients />
+
+      {/* Active Launch Spotlight: Handwriting Mastery Certification */}
+      <HandwritingMasterySpotlight />
 
       {/* Signature Programmes */}
       <section className="section relative overflow-hidden bg-gradient-to-br from-plum-deep via-plum to-plum-darkest text-ivory">

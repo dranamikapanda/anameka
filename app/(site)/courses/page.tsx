@@ -1,6 +1,7 @@
 import { PageHero } from "@/components/PageHero";
 import { CourseBrowser } from "@/components/CourseBrowser";
 import { CourseEnquiryForm } from "@/components/CourseEnquiryForm";
+import { HandwritingMasterySpotlight } from "@/components/HandwritingMasterySpotlight";
 import { VedantaGurukulVision } from "@/components/VedantaGurukulVision";
 import { JsonLd } from "@/components/JsonLd";
 import { getCourses } from "@/lib/data";
@@ -97,8 +98,11 @@ export default async function CoursesPage() {
         </div>
       </section>
 
+      {/* Active Launch Spotlight: Handwriting Mastery Certification */}
+      <HandwritingMasterySpotlight />
+
       {/* Course Catalog & Browser */}
-      <section className="section bg-ivory">
+      <section className="section bg-ivory pt-4">
         <div className="container-x">
           <div className="max-w-2xl mx-auto text-center mb-12">
             <span className="text-xs uppercase tracking-widest font-semibold text-gold-deep">

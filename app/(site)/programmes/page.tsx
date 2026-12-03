@@ -1,5 +1,6 @@
 import { PageHero } from "@/components/PageHero";
 import { ProgrammesBrowser } from "@/components/ProgrammesBrowser";
+import { HandwritingMasterySpotlight } from "@/components/HandwritingMasterySpotlight";
 import { CtaBand } from "@/components/CtaBand";
 import { JsonLd } from "@/components/JsonLd";
 import { getProgrammes } from "@/lib/data";
@@ -34,7 +35,10 @@ export default async function Programmes() {
         intro="Structured, transformative multi-week mentoring journeys that bring handwriting analysis, nervous system regulation, and focus habits to learners, parents, and educators."
       />
 
-      <section className="section bg-ivory">
+      {/* Active Launch Spotlight: Handwriting Mastery Certification */}
+      <HandwritingMasterySpotlight />
+
+      <section className="section bg-ivory pt-4">
         <div className="container-x">
           <ProgrammesBrowser programmes={all} />
         </div>
