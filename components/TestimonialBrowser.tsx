@@ -122,9 +122,31 @@ export function TestimonialBrowser({
 
                 {/* Quote */}
                 {t.kind === "written" && (
-                  <blockquote className="font-display text-lg sm:text-xl italic leading-relaxed text-plum">
-                    “{t.quote}”
-                  </blockquote>
+                  <div className="space-y-4">
+                    {t.image_url && (
+                      <button
+                        type="button"
+                        onClick={() => setOpen(idx)}
+                        className="group/img relative block w-full overflow-hidden rounded-2xl border border-gold/30 bg-cream/30"
+                        aria-label={`View official testimonial graphic from ${t.client_name}`}
+                      >
+                        <Image
+                          src={t.image_url}
+                          alt={`Testimonial of appreciation from ${t.client_name}`}
+                          width={800}
+                          height={900}
+                          className="h-56 w-full object-cover object-top transition-transform duration-300 group-hover/img:scale-[1.02]"
+                          sizes="(min-width:1024px) 33vw, 100vw"
+                        />
+                        <span className="absolute bottom-2 right-2 rounded-full bg-plum-deep/85 px-2.5 py-1 text-[10px] font-semibold text-gold-light backdrop-blur-sm border border-gold/30">
+                          Click to enlarge
+                        </span>
+                      </button>
+                    )}
+                    <blockquote className="font-display text-lg sm:text-xl italic leading-relaxed text-plum">
+                      “{t.quote}”
+                    </blockquote>
+                  </div>
                 )}
 
                 {t.kind === "whatsapp" && t.image_url && (

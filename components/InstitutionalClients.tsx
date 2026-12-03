@@ -12,10 +12,10 @@ export interface ClientEngagement {
 export const clientEngagements: ClientEngagement[] = [
   {
     name: "Indo Science Academy",
-    role: "Student Counsellor & Graphotherapist",
+    role: "Institutional Transformation, Branding, Vastu & Student Graphotherapy",
     category: "Institution",
-    workDone: "Conducted diagnostic handwriting analysis and targeted graphotherapy for students. Helped board and competitive aspirants overcome exam anxiety, mental fatigue, and focus resistance.",
-    impact: "Enhanced student concentration, calmer exam temperament & noticeable handwriting speed improvement.",
+    workDone: "End-to-end institutional transformation: scientific logo designing, branding, colour combinations, Vastu guidance, mobile number consultation, wristwatch & wall clock selection, plus student counselling and graphotherapy.",
+    impact: "Positive institutional energy, improved staff harmony, increased student flow, growing admissions & stronger market positioning — endorsed by Chairman Rajesh Kumar Behera.",
     icon: GraduationCap,
   },
   {

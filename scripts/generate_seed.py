@@ -60,10 +60,10 @@ for t in read("testimonials-draft.json"):
     svc_slug = t.get("service_slug") if t.get("service_slug") in valid_service_slugs else None
     fields = [
         q(t.get("kind")), q(t.get("client_name")), q(t.get("client_location")),
-        q(svc_slug), q(t.get("quote")), "true", q(t.get("permission_note")),
+        q(svc_slug), q(t.get("quote")), q(t.get("image_url")), "true", q(t.get("permission_note")),
         "true" if t.get("featured") else "false", "'published'"
     ]
-    out.append(f"insert into public.testimonials (kind,client_name,client_location,service_slug,quote,permission_confirmed,permission_note,featured,status) select {','.join(fields)} where not exists (select 1 from public.testimonials where quote = {q(t.get('quote'))});")
+    out.append(f"insert into public.testimonials (kind,client_name,client_location,service_slug,quote,image_url,permission_confirmed,permission_note,featured,status) select {','.join(fields)} where not exists (select 1 from public.testimonials where quote = {q(t.get('quote'))});")
 
 for s in read("social.json"):
     out.append(f"insert into public.social_links (platform,url,status) select {q(s.get('platform'))},{q(s.get('url'))},'published' where not exists (select 1 from public.social_links where url = {q(s.get('url'))});")

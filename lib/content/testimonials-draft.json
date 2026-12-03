@@ -1,5 +1,16 @@
 [
  {
+  "id": "test-indo-science-academy",
+  "kind": "written",
+  "client_name": "Rajesh Kumar Behera",
+  "client_location": "Chairman, Indo Science Academy",
+  "service_slug": "business-growth-guidance",
+  "featured": true,
+  "image_url": "/testimonials/indo-science-academy-testimonial.jpg",
+  "quote": "We sincerely appreciate Anamika Ma’am for her valuable guidance and contribution to the transformation of Indo Science Academy. From logo designing, branding, colour combinations and Vastu guidance to mobile number consultation, wristwatch and wall clock selection, her recommendations have helped us bring a fresh identity and positive direction to our institution. We have experienced encouraging changes in the institute, including positive energy, better staff harmony, improved coordination, increased student flow, growing admissions and stronger market positioning. Her contribution has gone beyond branding and has positively influenced our institutional culture and growth journey. Thank you, Anamika Ma’am, for being a part of the transformation of Indo Science Academy!",
+  "permission_note": "Official Testimonial of Appreciation from Rajesh Kumar Behera, Chairman, Indo Science Academy."
+ },
+ {
   "id": "test-manshi-jena",
   "kind": "written",
   "client_name": "Manshi Jena",
