@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { MessageCircle } from "lucide-react";
+import { MessageCircle, ShieldCheck, GraduationCap } from "lucide-react";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { YantraLines } from "@/components/YantraLines";
 import { FaqList } from "@/components/FaqList";
@@ -27,6 +27,7 @@ export default async function ProgrammePage({ params }: P) {
   if (!p) notFound();
   const others = all.filter((x) => x.slug !== p.slug && x.audience_key === p.audience_key).slice(0, 2);
   const book = `/book-consultation?service=${p.slug}`;
+  const isLaunching = p.slug === "handwriting-mastery-certification";
   return (
     <>
       <JsonLd data={[programmeSchema(p), ...(p.faqs.length ? [faqSchema(p.faqs)] : [])]} />
@@ -35,7 +36,22 @@ export default async function ProgrammePage({ params }: P) {
         <YantraLines className="pointer-events-none absolute -right-48 top-1/2 h-[700px] w-[700px] -translate-y-1/2 text-gold/25" />
         <div className="container-x relative">
           <Breadcrumbs light items={[{ name: "Programmes", path: "/programmes" }, { name: p.title, path: `/programmes/${p.slug}` }]} />
-          <p className="mt-10 text-gold-light">{p.audience}</p>
+          {isLaunching && (
+            <div className="mt-8 inline-flex flex-wrap items-center gap-2.5">
+              <span className="inline-flex items-center gap-2 rounded-full border border-gold bg-gold/20 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-gold-light">
+                <span className="relative flex h-2 w-2">
+                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-gold-light opacity-75" />
+                  <span className="relative inline-flex rounded-full h-2 w-2 bg-gold-light" />
+                </span>
+                <span>Now Launching • Admissions Open (Online &amp; Offline)</span>
+              </span>
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-gold/30 bg-white/5 px-3 py-1.5 text-xs font-medium text-ivory/90">
+                <GraduationCap className="h-3.5 w-3.5 text-gold-light" />
+                <span>VSGI Flagship Certification</span>
+              </span>
+            </div>
+          )}
+          <p className={isLaunching ? "mt-5 text-gold-light" : "mt-10 text-gold-light"}>{p.audience}</p>
           <h1 className="mt-4 max-w-4xl text-ivory">{p.title}</h1>
           {p.tagline && <p className="mt-6 max-w-2xl font-display text-[1.7rem] italic leading-snug text-ivory/85">{p.tagline}</p>}
           <div className="mt-10 flex flex-col gap-3 sm:flex-row">
@@ -89,6 +105,21 @@ export default async function ProgrammePage({ params }: P) {
                 <span>Ask on WhatsApp</span>
               </a>
             </div>
+
+            {isLaunching && (
+              <div className="rounded-3xl border border-gold/30 bg-white p-6 shadow-soft">
+                <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-gold-deep">
+                  <ShieldCheck className="h-4 w-4 text-gold-deep" />
+                  <span>Accredited Certification</span>
+                </div>
+                <p className="mt-2 font-display text-xl text-plum font-medium">
+                  VSGI • Vedanta Siksha Gurukul International
+                </p>
+                <p className="mt-1.5 text-xs text-charcoal/80 leading-relaxed">
+                  Awarded under <strong>Indian Vastu &amp; Astrological Research Centre (Regd)</strong> — A Unit of IVARC • <strong>ISO 9001-2015 Certified</strong>. Includes practice manuals and live sample reviews.
+                </p>
+              </div>
+            )}
           </div>
         </aside>
       </div>

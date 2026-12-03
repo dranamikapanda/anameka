@@ -72,12 +72,24 @@ export function CourseBrowser({
       <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3 items-stretch">
         {filtered.map((c) => {
           const isExpanded = expandedCourse === c.slug;
+          const isLaunching = c.slug === "handwriting-mastery-certification";
           return (
             <article
               key={c.slug}
-              className="group relative flex flex-col justify-between rounded-3xl border border-gold/30 bg-white/95 p-6 sm:p-8 shadow-soft transition-all duration-300 hover:border-gold hover:shadow-gold-glow hover:-translate-y-1"
+              className={`group relative flex flex-col justify-between rounded-3xl bg-white/95 p-6 sm:p-8 shadow-soft transition-all duration-300 hover:border-gold hover:shadow-gold-glow hover:-translate-y-1 ${
+                isLaunching ? "border-2 border-gold ring-4 ring-gold/15" : "border border-gold/30"
+              }`}
             >
               <div>
+                {isLaunching && (
+                  <div className="mb-4 inline-flex items-center gap-2 rounded-full bg-plum px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-gold-light shadow-sm">
+                    <span className="relative flex h-2 w-2">
+                      <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-gold-light opacity-75" />
+                      <span className="relative inline-flex rounded-full h-2 w-2 bg-gold-light" />
+                    </span>
+                    <span>Now Launching • Admissions Open</span>
+                  </div>
+                )}
                 {/* Header Icon & Duration Pill */}
                 <div className="flex items-center justify-between gap-3 mb-5">
                   <div className="grid h-12 w-12 place-items-center rounded-2xl border border-gold/30 bg-gold/10 text-gold-deep">

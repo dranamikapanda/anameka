@@ -1,5 +1,27 @@
 [
   {
+    "slug": "handwriting-mastery-certification",
+    "title": "Handwriting Mastery Certification (Now Launching)",
+    "category": "graphology",
+    "tagline": "Transform Penmanship, Subconscious Focus & Teaching Mastery",
+    "duration": "Now Launching • Online & Offline",
+    "format": "Live Online Interactive Sessions + Offline Classroom Workshops (Bhubaneswar)",
+    "level": "Open to Everyone — Teachers, Homemakers, Principals, Professionals & Students",
+    "next_batch": "Launching Batch Admissions Open",
+    "description": "Our flagship universal certification launching under Vedanta Siksha Gurukul International (VSGI). Master scientific handwriting mechanics, ergonomic speed, subconscious graphotherapy, and step-by-step coaching pedagogy to transform your own writing or build a rewarding teaching practice.",
+    "modules": [
+      "Scientific Anatomy of Writing: Grip, posture, pressure, slant, baseline & spacing psychology",
+      "Cognitive Focus & Memory: Brain-hand rewiring techniques for sustained concentration",
+      "Speed & Presentation Aesthetics: Effortless high-speed legibility without wrist fatigue",
+      "Universal Graphotherapy: Detecting emotional stress, anxiety, or lethargy & prescribing 21-day drills",
+      "Signature & Executive Presence: Aligning signature strokes with confidence and authority",
+      "Pedagogy & Coaching Blueprint: Ready-to-teach modules for kids, teens, schools & home coaching"
+    ],
+    "certification": "Certified Handwriting Mastery Specialist (VSGI • IVARC • ISO 9001-2015)",
+    "includes": "Structured Practice Manuals, Live Sample Evaluations, Coaching Templates & Direct Mentor Guidance",
+    "icon": "PenLine"
+  },
+  {
     "slug": "mobile-numerology-certification",
     "title": "Mobile & Applied Numerology Practitioner Course",
     "category": "numerology",

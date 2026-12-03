@@ -64,16 +64,31 @@ export function ProgrammesBrowser({ programmes }: { programmes: Programme[] }) {
 
       {/* Symmetrical Programme Cards Grid */}
       <div className="grid gap-7 md:grid-cols-2 lg:grid-cols-3 items-stretch">
-        {filtered.map((p) => (
+        {filtered.map((p) => {
+          const isLaunching = p.slug === "handwriting-mastery-certification";
+          return (
           <article
             key={p.slug}
-            className="group relative flex flex-col justify-between rounded-3xl border border-gold/30 bg-white/95 p-6 sm:p-7 shadow-soft transition-all duration-300 hover:border-gold hover:shadow-gold-glow hover:-translate-y-1"
+            className={`group relative flex flex-col justify-between rounded-3xl bg-white/95 p-6 sm:p-7 shadow-soft transition-all duration-300 hover:border-gold hover:shadow-gold-glow hover:-translate-y-1 ${
+              isLaunching ? "border-2 border-gold ring-4 ring-gold/15" : "border border-gold/30"
+            }`}
           >
             <div>
+              {/* Launching Highlight Ribbon */}
+              {isLaunching && (
+                <div className="mb-3 inline-flex items-center gap-2 rounded-full bg-plum px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-gold-light shadow-sm">
+                  <span className="relative flex h-2 w-2">
+                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-gold-light opacity-75" />
+                    <span className="relative inline-flex rounded-full h-2 w-2 bg-gold-light" />
+                  </span>
+                  <span>Now Launching • Admissions Open</span>
+                </div>
+              )}
+
               {/* Header Badge */}
               <div className="flex items-center justify-between gap-2 mb-4">
                 <span className="inline-flex items-center gap-1.5 rounded-full border border-gold/30 bg-gold/10 px-3 py-1 text-xs font-semibold text-gold-deep">
-                  <Users className="h-3 w-3" />
+                  <Users className="h-3 w-3 shrink-0" />
                   <span>{p.audience}</span>
                 </span>
               </div>
@@ -138,7 +153,8 @@ export function ProgrammesBrowser({ programmes }: { programmes: Programme[] }) {
               </a>
             </div>
           </article>
-        ))}
+          );
+        })}
       </div>
     </div>
   );
