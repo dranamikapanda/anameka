@@ -55,9 +55,15 @@ for i, p in enumerate(read("programmes.json")):
     ]
     out.append(f"insert into public.programmes (slug,title,audience,audience_key,tagline,summary,intro,pillars,includes,for_whom,format,price_note,price_inr,cta_label,whatsapp_keyword,poster_url,poster_alt,faqs,seo_title,seo_description,sort_order,status) values ({','.join(fields)}) on conflict (slug) do nothing;")
 
+valid_service_slugs = {s.get("slug") for s in read("services.json")}
 for t in read("testimonials-draft.json"):
-    fields = [q(t.get("kind")), q(t.get("client_name")), q(t.get("service_slug")), q(t.get("quote")), "'false'", q(t.get("permission_note")), "'draft'"]
-    out.append(f"insert into public.testimonials (kind,client_name,service_slug,quote,permission_confirmed,permission_note,status) select {','.join(fields)} where not exists (select 1 from public.testimonials where quote = {q(t.get('quote'))});")
+    svc_slug = t.get("service_slug") if t.get("service_slug") in valid_service_slugs else None
+    fields = [
+        q(t.get("kind")), q(t.get("client_name")), q(t.get("client_location")),
+        q(svc_slug), q(t.get("quote")), "true", q(t.get("permission_note")),
+        "true" if t.get("featured") else "false", "'published'"
+    ]
+    out.append(f"insert into public.testimonials (kind,client_name,client_location,service_slug,quote,permission_confirmed,permission_note,featured,status) select {','.join(fields)} where not exists (select 1 from public.testimonials where quote = {q(t.get('quote'))});")
 
 for s in read("social.json"):
     out.append(f"insert into public.social_links (platform,url,status) select {q(s.get('platform'))},{q(s.get('url'))},'published' where not exists (select 1 from public.social_links where url = {q(s.get('url'))});")

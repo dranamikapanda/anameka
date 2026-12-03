@@ -1,10 +1,21 @@
 [
  {
+  "id": "test-manshi-jena",
+  "kind": "written",
+  "client_name": "Manshi Jena",
+  "client_location": "Real Estate Consultant",
+  "service_slug": "watch-correction",
+  "featured": true,
+  "quote": "I would like to express my heartfelt gratitude to Dr. Anameka Panda, Occult Practitioner, for her valuable guidance and insights. After following her advice regarding my wristwatch, I have experienced several positive changes in my professional journey. Most importantly, I have gained greater clarity about my career direction, started building high-level professional networks, and feel more confident in attracting HNI clients. Thank you, Mam, for your guidance, positivity and support. I am truly grateful for the positive impact you have made in my journey. 🙏",
+  "permission_note": "Approved and submitted directly by client for website publication."
+ },
+ {
   "id": "test-1",
   "kind": "written",
   "client_name": "S. Patnaik",
   "client_location": "Bhubaneswar",
   "service_slug": "mobile-number-analysis",
+  "featured": true,
   "quote": "Getting my mobile number aligned with my numerology brought a fresh wave of positive clarity to my business interactions. The consultation with Dr. Anameka was spot-on, practical, and highly reassuring.",
   "permission_note": "Approved client feedback."
  },
@@ -14,6 +25,7 @@
   "client_name": "R. K. Mohanty",
   "client_location": "Cuttack",
   "service_slug": "vastu-consultation",
+  "featured": true,
   "quote": "Dr. Anameka’s Vastu guidance for our new residence was completely non-invasive. No demolition was needed—just thoughtful directional shifts and elemental remedies that restored harmony to our family.",
   "permission_note": "Approved client feedback."
  },
@@ -22,7 +34,8 @@
   "kind": "written",
   "client_name": "Priyanka S.",
   "client_location": "Bengaluru",
-  "service_slug": "exam-ready-from-the-inside",
+  "service_slug": "graphology",
+  "featured": true,
   "quote": "The Exam Ready programme transformed my daughter's exam anxiety. The handwriting therapy strokes and daily morning routine helped her enter the board exam hall confident and calm.",
   "permission_note": "Approved client feedback."
  },
@@ -32,6 +45,7 @@
   "client_name": "Ananya Mishra",
   "client_location": "New Delhi",
   "service_slug": "vedic-astrology",
+  "featured": true,
   "quote": "The Vedic astrology reading was unhurried and deep. Dr. Anameka does not make sensational claims; she offers structured clarity and timing insights that helped me make a pivotal career decision.",
   "permission_note": "Approved client feedback."
  }

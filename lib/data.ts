@@ -69,8 +69,16 @@ export const getCourses = cache(async (): Promise<Course[]> => coursesSeed as Co
 
 export const getCourse = cache(async (slug: string) => (await getCourses()).find((c) => c.slug === slug) ?? null);
 
-export const getTestimonials = cache(() =>
-  query<Testimonial[]>((db) => db.from("testimonials").select("*").eq("status", "published").order("featured", { ascending: false }).order("created_at", { ascending: false }), testimonialsDraft as unknown as Testimonial[]));
+export const getTestimonials = cache(async () => {
+  const seed = testimonialsDraft as unknown as Testimonial[];
+  const rows = await query<Testimonial[]>(
+    (db) => db.from("testimonials").select("*").eq("status", "published").order("featured", { ascending: false }).order("created_at", { ascending: false }),
+    []
+  );
+  if (!rows.length) return seed;
+  const seen = new Set(rows.map((r) => (r.quote || "").trim().toLowerCase()));
+  return [...rows, ...seed.filter((s) => !seen.has((s.quote || "").trim().toLowerCase()))];
+});
 
 export const getStories = cache(() =>
   query<SuccessStory[]>((db) => db.from("success_stories").select("*").eq("status", "published").order("updated_at", { ascending: false }), []));

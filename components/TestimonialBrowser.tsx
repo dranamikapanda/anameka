@@ -113,8 +113,8 @@ export function TestimonialBrowser({
                     ))}
                   </div>
 
-                  {t.service_slug && (
-                    <span className="rounded-full border border-gold/25 bg-gold/10 px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-gold-deep truncate max-w-[140px]">
+                  {t.service_slug && getServiceTitle(t.service_slug) && (
+                    <span className="rounded-full border border-gold/25 bg-gold/10 px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-gold-deep truncate max-w-[190px]">
                       {getServiceTitle(t.service_slug)}
                     </span>
                   )}
