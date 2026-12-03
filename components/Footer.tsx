@@ -59,9 +59,14 @@ export async function Footer() {
               <ShieldCheck className="h-4 w-4 text-gold shrink-0" />
               <span>ISO 9001-2015 Certified</span>
             </div>
-            <p className="mt-2 text-sm font-semibold text-ivory">A Unit of IVARC</p>
-            <p className="mt-0.5 text-xs text-ivory/70 leading-snug">
-              Managed by: <span className="text-gold-light/90 font-medium">Indian Vastu &amp; Astrological Research Centre (Regd)</span>
+            <p className="mt-2 text-sm font-semibold text-ivory">
+              VSGI — Vedanta Siksha Gurukul International
+            </p>
+            <p className="mt-1 text-xs text-ivory/75 leading-snug">
+              A Unit of IVARC • Managed by:{" "}
+              <span className="text-gold-light/90 font-medium">
+                Indian Vastu &amp; Astrological Research Centre (Regd)
+              </span>
             </p>
           </div>
 
@@ -155,7 +160,9 @@ export async function Footer() {
           <h2 className="mb-4 font-display text-xl text-gold-light">Explore</h2>
           <ul className={col}>
             {[
-              ["About", "/about"],
+              ["About Dr. Anameka", "/about"],
+              ["Vedanta Siksha Gurukul (VSGI)", "/gurukul"],
+              ["Courses & Academy", "/courses"],
               ["Programmes", "/programmes"],
               ["Testimonials", "/testimonials"],
               ["Success stories", "/success-stories"],
@@ -244,9 +251,9 @@ export async function Footer() {
       <div className="border-t border-gold/20 bg-[#040913]">
         <div className="container-x flex flex-col gap-4 py-6 text-sm text-ivory/70 md:flex-row md:items-center md:justify-between">
           <div>
-            <p>© {new Date().getFullYear()} {s.name}. All rights reserved.</p>
+            <p>© {new Date().getFullYear()} {s.name} · VSGI (Vedanta Siksha Gurukul International). All rights reserved.</p>
             <p className="mt-1 text-xs text-gold-light/80">
-              A Unit of IVARC • Managed by Indian Vastu &amp; Astrological Research Centre (Regd) • ISO 9001-2015 Certified
+              anamekavsgi.com • A Unit of IVARC • Managed by Indian Vastu &amp; Astrological Research Centre (Regd) • ISO 9001-2015 Certified
             </p>
           </div>
           <ul className="flex flex-wrap gap-x-5 gap-y-2">

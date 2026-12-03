@@ -79,8 +79,15 @@ export default async function About() {
                   Dr. Anameka S Panda
                 </h3>
                 <p className="mt-1 text-xs text-charcoal/70">
-                  Ph.D. Hon. • Certified Occult Practitioner
+                  Founder &amp; Principal Mentor — VSGI (Vedanta Siksha Gurukul International)
                 </p>
+                <Link
+                  href="/gurukul"
+                  className="mt-2 inline-flex items-center gap-1 text-xs font-semibold text-gold-deep hover:underline"
+                >
+                  <span>Explore VSGI Academy</span>
+                  <ArrowRight className="h-3 w-3" />
+                </Link>
 
                 <div className="mt-5 space-y-3 border-t border-gold/20 pt-4 text-xs sm:text-sm text-charcoal/80">
                   <div className="flex items-start gap-2.5">

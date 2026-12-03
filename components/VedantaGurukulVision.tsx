@@ -1,4 +1,6 @@
+import Link from "next/link";
 import {
+  ArrowRight,
   BookOpen,
   CheckCircle2,
   Compass,
@@ -54,7 +56,7 @@ const corePillars = [
   },
 ];
 
-export function VedantaGurukulVision() {
+export function VedantaGurukulVision({ showExploreLink = true }: { showExploreLink?: boolean }) {
   return (
     <section
       id="vedanta-siksha-gurukul"
@@ -68,7 +70,7 @@ export function VedantaGurukulVision() {
         <div className="mx-auto max-w-3xl text-center">
           <span className="inline-flex items-center gap-1.5 rounded-full border border-gold/40 bg-gold/15 px-3.5 py-1 text-xs font-semibold uppercase tracking-widest text-gold-deep">
             <Sparkles className="h-3.5 w-3.5" />
-            <span>Vedanta Siksha Gurukul</span>
+            <span>VSGI • Vedanta Siksha Gurukul International</span>
           </span>
 
           <h2 className="mt-4 font-display text-plum">
@@ -231,6 +233,18 @@ export function VedantaGurukulVision() {
               </article>
             ))}
           </div>
+
+          {showExploreLink && (
+            <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
+              <Link href="/gurukul" className="btn-plum group">
+                <span>Explore Vedanta Siksha Gurukul (VSGI)</span>
+                <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+              </Link>
+              <Link href="/courses" className="btn-gold">
+                <span>View VSGI Courses &amp; Certifications</span>
+              </Link>
+            </div>
+          )}
         </div>
       </div>
     </section>

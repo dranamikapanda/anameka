@@ -47,9 +47,9 @@ import { waLink } from "@/lib/env";
 export async function generateMetadata() {
   return buildMetadata({
     path: "/",
-    title: "Dr. Anameka S Panda | Vedic Astrology, Vastu & Graphology Consultant",
+    title: "Dr. Anameka S Panda & VSGI | Vedanta Siksha Gurukul International",
     description:
-      "Personalised consultations with Dr. Anameka S Panda in Vedic astrology, Vastu, graphology, graphotherapy and remedial practices. Online worldwide and in person. Call +91 79925 12533.",
+      "Official home of Dr. Anameka S Panda and VSGI (Vedanta Siksha Gurukul International). Personalised Vedic Astrology, Vastu, Graphology, Energy Healing consultations & accredited Vedic science courses. Call +91 79925 12533.",
   });
 }
 
@@ -177,26 +177,29 @@ export default async function Home() {
               </div>
 
               <div className="hidden lg:flex absolute -right-6 xl:-right-10 bottom-10 z-20 items-center gap-2.5 rounded-xl border border-gold/40 bg-plum-deep/95 px-3 py-1.5 xl:px-3.5 xl:py-2 shadow-xl backdrop-blur-md animate-float [animation-delay:1.5s]">
-                <div className="grid h-7 w-7 place-items-center rounded-full bg-whatsapp/20 text-whatsapp shrink-0">
-                  <CheckCircle2 className="h-3.5 w-3.5" />
+                <div className="grid h-7 w-7 place-items-center rounded-full bg-gold/20 text-gold-light shrink-0">
+                  <GraduationCap className="h-3.5 w-3.5" />
                 </div>
                 <div>
-                  <p className="text-xs font-semibold text-ivory leading-none">Holistic Care</p>
-                  <p className="text-[10px] text-gold-light mt-0.5">Vedic · Vastu · Script</p>
+                  <p className="text-xs font-semibold text-ivory leading-none">VSGI Academy</p>
+                  <p className="text-[10px] text-gold-light mt-0.5">Vedanta Siksha Gurukul</p>
                 </div>
               </div>
             </div>
 
             {/* Mobile/Tablet Trust Ribbon - placed cleanly underneath the portrait */}
-            <div className="relative z-20 mt-3 flex flex-wrap items-center justify-center gap-2 lg:hidden w-full max-w-[300px]">
+            <div className="relative z-20 mt-3 flex flex-wrap items-center justify-center gap-2 lg:hidden w-full max-w-[320px]">
               <div className="flex items-center gap-1.5 rounded-lg border border-gold/40 bg-plum-deep/95 px-2.5 py-1.5 shadow-md backdrop-blur-md">
                 <Sparkles className="h-3 w-3 text-gold-light" />
                 <span className="text-[11px] font-semibold text-gold-light">15+ Years Practice</span>
               </div>
-              <div className="flex items-center gap-1.5 rounded-lg border border-gold/40 bg-plum-deep/95 px-2.5 py-1.5 shadow-md backdrop-blur-md">
-                <CheckCircle2 className="h-3 w-3 text-whatsapp" />
-                <span className="text-[11px] font-semibold text-ivory">Certified Holistic Care</span>
-              </div>
+              <Link
+                href="/gurukul"
+                className="flex items-center gap-1.5 rounded-lg border border-gold/40 bg-plum-deep/95 px-2.5 py-1.5 shadow-md backdrop-blur-md"
+              >
+                <GraduationCap className="h-3 w-3 text-gold-light" />
+                <span className="text-[11px] font-semibold text-ivory">VSGI · Vedanta Gurukul</span>
+              </Link>
             </div>
           </div>
         </div>
@@ -278,6 +281,9 @@ export default async function Home() {
             <div className="mt-8 flex flex-wrap items-center gap-4">
               <Link href="/about" className="btn-plum">
                 Read full biography
+              </Link>
+              <Link href="/gurukul" className="btn-ghost">
+                About VSGI Gurukul
               </Link>
               <a
                 href={waLink("Hello Dr. Anameka, I would like to introduce myself and discuss a consultation.")}

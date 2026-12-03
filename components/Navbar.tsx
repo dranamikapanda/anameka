@@ -10,6 +10,7 @@ import { track } from "@/lib/analytics";
 
 const links = [
   { href: "/about", label: "About" },
+  { href: "/gurukul", label: "Gurukul (VSGI)" },
   { href: "/services", label: "Services" },
   { href: "/courses", label: "Courses" },
   { href: "/programmes", label: "Programmes" },
@@ -61,14 +62,14 @@ export function Navbar({ logoUrl }: { logoUrl?: string }) {
         </Link>
 
         {/* Desktop navigation */}
-        <ul className="hidden items-center gap-7 lg:flex">
+        <ul className="hidden items-center gap-4 xl:gap-6 lg:flex">
           {links.map((l) => (
             <li key={l.href}>
               <Link
                 href={l.href}
                 aria-current={active(l.href) ? "page" : undefined}
                 className={cn(
-                  "relative py-1 text-[0.95rem] font-medium tracking-wide transition-colors",
+                  "relative py-1 text-[0.875rem] xl:text-[0.925rem] font-medium tracking-wide transition-colors whitespace-nowrap",
                   "text-white/90 hover:text-gold-light",
                   active(l.href) ? "text-gold-light" : "text-white/90",
                   "after:absolute after:-bottom-0.5 after:left-0 after:h-[2px] after:bg-gradient-to-r after:from-gold after:to-gold-light after:transition-all after:duration-300",
