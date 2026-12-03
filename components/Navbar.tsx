@@ -10,7 +10,7 @@ import { track } from "@/lib/analytics";
 
 const links = [
   { href: "/about", label: "About" },
-  { href: "/gurukul", label: "Gurukul (VSGI)" },
+  { href: "/gurukul", label: "VSGI Gurukul" },
   { href: "/services", label: "Services" },
   { href: "/courses", label: "Courses" },
   { href: "/programmes", label: "Programmes" },
@@ -56,20 +56,20 @@ export function Navbar({ logoUrl }: { logoUrl?: string }) {
       >
         Skip to content
       </a>
-      <nav className="container-x flex items-center justify-between" aria-label="Main">
-        <Link href="/" aria-label="Dr. Anameka S Panda, home" className="transition-transform hover:scale-[1.01]">
+      <nav className="container-x flex items-center justify-between gap-4" aria-label="Main">
+        <Link href="/" aria-label="Dr. Anameka S Panda & VSGI, home" className="shrink-0 transition-transform hover:scale-[1.01]">
           <Logo src={logoUrl} light />
         </Link>
 
         {/* Desktop navigation */}
-        <ul className="hidden items-center gap-4 xl:gap-6 lg:flex">
+        <ul className="hidden items-center gap-4 2xl:gap-6 xl:flex">
           {links.map((l) => (
-            <li key={l.href}>
+            <li key={l.href} className="shrink-0">
               <Link
                 href={l.href}
                 aria-current={active(l.href) ? "page" : undefined}
                 className={cn(
-                  "relative py-1 text-[0.875rem] xl:text-[0.925rem] font-medium tracking-wide transition-colors whitespace-nowrap",
+                  "relative py-1 text-[0.84rem] 2xl:text-[0.9rem] font-medium tracking-wide transition-colors whitespace-nowrap",
                   "text-white/90 hover:text-gold-light",
                   active(l.href) ? "text-gold-light" : "text-white/90",
                   "after:absolute after:-bottom-0.5 after:left-0 after:h-[2px] after:bg-gradient-to-r after:from-gold after:to-gold-light after:transition-all after:duration-300",
@@ -83,35 +83,36 @@ export function Navbar({ logoUrl }: { logoUrl?: string }) {
         </ul>
 
         {/* Right actions: WhatsApp + Book */}
-        <div className="flex items-center gap-3">
-          {/* Quick WhatsApp Link in header - visible on tablet landscape & desktop */}
+        <div className="flex items-center gap-2.5 shrink-0">
+          {/* Quick WhatsApp Link in header */}
           <a
             href={waLink("Hello Dr. Anameka, I am visiting your website and would like to inquire about a consultation.")}
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => track("whatsapp_click", { location: "navbar" })}
-            className="hidden md:inline-flex items-center gap-2 rounded-full px-3.5 py-2 text-xs font-medium transition-all duration-300 border border-whatsapp/50 bg-whatsapp/20 text-white hover:bg-whatsapp/35 shadow-xs"
+            className="hidden md:inline-flex items-center gap-1.5 rounded-full px-3 py-2 text-xs font-medium whitespace-nowrap transition-all duration-300 border border-whatsapp/50 bg-whatsapp/20 text-white hover:bg-whatsapp/35 shadow-xs"
             aria-label="Direct WhatsApp Chat"
+            title="Chat on WhatsApp"
           >
-            <span className="relative flex h-2 w-2">
+            <span className="relative flex h-2 w-2 shrink-0">
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-whatsapp opacity-75"></span>
               <span className="relative inline-flex rounded-full h-2 w-2 bg-whatsapp"></span>
             </span>
-            <MessageCircle className="h-3.5 w-3.5 fill-current" />
-            <span>WhatsApp</span>
+            <MessageCircle className="h-3.5 w-3.5 fill-current shrink-0" />
+            <span className="xl:hidden 2xl:inline">WhatsApp</span>
           </a>
 
           <Link
             href="/book-consultation"
-            className="btn-gold hidden sm:inline-flex !py-2.5 !px-5 text-sm"
+            className="btn-gold hidden sm:inline-flex !py-2 !px-4 text-xs xl:text-[0.82rem] whitespace-nowrap shrink-0"
           >
-            Book consultation
+            Book Session
           </Link>
 
-          {/* Mobile menu trigger */}
+          {/* Mobile & Tablet menu trigger */}
           <button
             onClick={() => setOpen(true)}
-            className="rounded-full p-2.5 transition-colors lg:hidden text-white hover:bg-white/10"
+            className="rounded-full p-2.5 transition-colors xl:hidden text-white hover:bg-white/10"
             aria-label="Open menu"
             aria-expanded={open}
           >
@@ -123,7 +124,7 @@ export function Navbar({ logoUrl }: { logoUrl?: string }) {
       {/* Mobile Menu Overlay */}
       {open && (
         <div
-          className="fixed inset-0 z-50 flex flex-col justify-between overflow-y-auto bg-[#0B1A30]/98 backdrop-blur-2xl lg:hidden animate-[fadein_.25s_ease-out]"
+          className="fixed inset-0 z-50 flex flex-col justify-between overflow-y-auto bg-[#0B1A30]/98 backdrop-blur-2xl xl:hidden animate-[fadein_.25s_ease-out]"
           role="dialog"
           aria-modal="true"
           aria-label="Menu"
