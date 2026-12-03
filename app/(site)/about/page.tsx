@@ -16,6 +16,7 @@ import { CtaBand } from "@/components/CtaBand";
 import { GalleryGrid } from "@/components/GalleryGrid";
 import { AssociatedBrands } from "@/components/AssociatedBrands";
 import { InstitutionalClients } from "@/components/InstitutionalClients";
+import { VedantaGurukulVision } from "@/components/VedantaGurukulVision";
 import { JsonLd } from "@/components/JsonLd";
 import { getGallery, getProfile, getServices, getSettings } from "@/lib/data";
 import { buildMetadata, webPageSchema } from "@/lib/seo";
@@ -260,6 +261,9 @@ export default async function About() {
           </div>
         </section>
       )}
+
+      {/* Vedanta Siksha Gurukul — Vision, Mission & Five Core Pillars */}
+      <VedantaGurukulVision />
 
       {/* Associated Brands & Digital Platforms */}
       <AssociatedBrands />

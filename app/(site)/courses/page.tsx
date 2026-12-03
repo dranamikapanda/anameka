@@ -1,6 +1,7 @@
 import { PageHero } from "@/components/PageHero";
 import { CourseBrowser } from "@/components/CourseBrowser";
 import { CourseEnquiryForm } from "@/components/CourseEnquiryForm";
+import { VedantaGurukulVision } from "@/components/VedantaGurukulVision";
 import { JsonLd } from "@/components/JsonLd";
 import { getCourses } from "@/lib/data";
 import { buildMetadata, webPageSchema } from "@/lib/seo";
@@ -53,10 +54,10 @@ export default async function CoursesPage() {
       />
 
       <PageHero
-        badge="Sacred Occult Academy"
+        badge="Vedanta Siksha Gurukul • Sacred Academy"
         title="Courses & Masterclasses"
         crumbs={[{ name: "Courses", path: "/courses" }]}
-        intro="Step into authentic esoteric mastery. Learn Mobile Numerology, Graphology, Wrist Watch Analysis, Reiki & Crystal Healing, Scientific Logo Designing, and Astro-Vastu through structured Online live classes & Offline in-person batches in Bhubaneswar."
+        intro="Where Ancient Wisdom Meets Modern Purpose. Learn Handwriting & Signature Science, Mobile Numerology, Wristwatch Therapy, Reiki & Crystal Healing, Scientific Logo Analysis, Vastu Shastra, and Panchkosha Vigyan through Online live classes & Offline in-person batches."
         ctaHref="#course-enquiry-section"
         ctaText="Register Course Interest"
         showWhatsAppCta
@@ -112,6 +113,9 @@ export default async function CoursesPage() {
           <CourseBrowser courses={courses} />
         </div>
       </section>
+
+      {/* Vedanta Siksha Gurukul — Vision, Mission & Five Core Pillars */}
+      <VedantaGurukulVision />
 
       {/* Course Enquiry Form Section */}
       <section id="course-enquiry-section" className="section bg-cream scroll-mt-24">

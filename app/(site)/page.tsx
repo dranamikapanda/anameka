@@ -16,6 +16,7 @@ import { InteractiveConsultationTools } from "@/components/InteractiveConsultati
 import { MasterOverviewPillars } from "@/components/MasterOverviewPillars";
 import { AssociatedBrands } from "@/components/AssociatedBrands";
 import { InstitutionalClients } from "@/components/InstitutionalClients";
+import { VedantaGurukulVision } from "@/components/VedantaGurukulVision";
 import {
   GraduationCap,
   Briefcase,
@@ -343,6 +344,9 @@ export default async function Home() {
           </div>
         </div>
       </section>
+
+      {/* Vedanta Siksha Gurukul — Vision, Mission & Five Core Pillars */}
+      <VedantaGurukulVision />
 
       {/* Associated Brands & Digital Platforms */}
       <AssociatedBrands />
